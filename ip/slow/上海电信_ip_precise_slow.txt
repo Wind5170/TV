@@ -1,4 +1,4 @@
-# 20261130_2040_precise_slow
+# 20261201_1241_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://rongrong.synology.me:14022	489.36 KB/s	489.4
-http://www.yyf1991.top:9999	390.56 KB/s	390.6
+http://rongrong.synology.me:14022	489.14 KB/s	489.1
+http://www.yyf1991.top:9999	219.82 KB/s	219.8
