@@ -1,6 +1,5 @@
-# 20261203_1738_precise_slow
+# 20261204_1003_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://183.236.43.98:4111	487.06 KB/s	487.1
-http://line1.huase.ltd:8888	463.34 KB/s	463.3
-http://www.yahao.host:4022	436.33 KB/s	436.3
-http://125.89.163.44:8888	335.53 KB/s	335.5
+http://home.8v8.fun:4333	459.78 KB/s	459.8
+http://line1.huase.ltd:8888	411.54 KB/s	411.5
+http://125.89.163.44:8888	208.56 KB/s	208.6
