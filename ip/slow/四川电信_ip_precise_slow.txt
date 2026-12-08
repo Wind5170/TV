@@ -1,3 +1,3 @@
-# 20261208_0449_precise_slow
+# 20261208_1956_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://hhska.3322.org:8096	114.79 KB/s	114.8
+http://hhska.3322.org:8096	181.13 KB/s	181.1
