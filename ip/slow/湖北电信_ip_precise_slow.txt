@@ -1,3 +1,3 @@
-# 20261209_0427_precise_slow
+# 20261209_2255_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://zhangkx717.cn:9999	33.94 KB/s	33.9
+http://zhangkx717.cn:9999	379.99 KB/s	380.0
