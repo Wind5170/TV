@@ -1,4 +1,4 @@
-# 20261215_1715_precise_slow
+# 20261216_0900_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://remote.jackye.site:8000	418.53 KB/s	418.5
-http://woc.iiiya.cn:18888	353.81 KB/s	353.8
+http://remote.jackye.site:8000	379.34 KB/s	379.3
+http://woc.iiiya.cn:18888	281.80 KB/s	281.8
