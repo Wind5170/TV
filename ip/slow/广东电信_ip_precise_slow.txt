@@ -1,3 +1,4 @@
-# 20261224_1102_precise_slow
+# 20261224_1802_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://home.8v8.fun:4333	499.71 KB/s	499.7
+http://183.236.43.98:4111	427.91 KB/s	427.9
+http://www.yahao.host:4022	253.97 KB/s	254.0
