@@ -1,4 +1,5 @@
-# 20261229_1149_precise_slow
+# 20261229_1920_precise_slow
 # 服务器地址	速度	速度(KB/s)
-http://www.wpfhome.cn:5555	423.68 KB/s	423.7
-http://14.109.226.185:8181	0.17 KB/s	0.2
+http://www.wpfhome.cn:5555	465.40 KB/s	465.4
+http://2.wyb.cq.cn:8181	5.02 KB/s	5.0
+http://14.109.226.185:8181	0.16 KB/s	0.2
