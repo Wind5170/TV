@@ -1,3 +1,0 @@
-# 20261230_1855_precise
-# 服务器地址	速度	速度(KB/s)
-http://rongrong.synology.me:14022	558.99 KB/s	559.0
